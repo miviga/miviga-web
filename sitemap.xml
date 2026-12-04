@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://sitemaps.org">
   <url>
-    <loc>https://miviga.com/</loc>
+    <loc>https://miviga.com</loc>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://miviga.com</loc>
+    <loc>https://miviga.comprivacy.html</loc>
     <priority>0.5</priority>
   </url>
 </urlset>
